@@ -1,28 +1,13 @@
 # Public Problem Solving
 
-A shared frontend for connecting public problems, projects, research, and open data. Starting with air quality, with room to grow into other public problems.
+We're building a shared place for people to understand public problems, connect useful knowledge, and work on solutions together.
 
-This is a small foundation: a homepage and two editable catalogs. Data stays in its source repositories; the site currently links to sources rather than importing their datasets.
+Our first focus is air quality. We're starting with a small home for [projects](data/projects.json) and [public data sources](data/sources.json), making existing work easier to find and build on. Data stays in its source repositories, and this space will grow as new projects take shape.
 
-## Philosophy
-
-Our [philosophy](docs/philosophy.md) explains why we're building this and how we want to work together.
-
-## Structure
-
-```text
-index.html          Homepage and navigation
-src/main.js         Catalog rendering and project-to-source links
-src/styles.css      Shared styles
-data/projects.json  Our projects (empty until the first is added)
-data/sources.json   Public repositories and data references
-docs/philosophy.md  The project's philosophical backbone
-```
+Our [philosophy](docs/philosophy.md) explains what guides this work and how we want to collaborate.
 
 ## Add a project or source
 
-Add an entry to the matching JSON array with `id`, `name`, `description`, `url`, and `topics` (an array of strings). Use a unique lowercase, hyphenated ID and an HTTPS URL. Projects can also include `sourceIds`, an array of IDs from `sources.json`, to link related data sources.
+We welcome questions, local knowledge, research, data, and code. [Open an issue](https://github.com/yashveeeeeeer/public-problem-solving/issues) to start a conversation, or send a pull request to contribute. Include public sources and enough context for someone else to build on your work.
 
-Start with a small, useful contribution. Open an issue to discuss a public problem, or a pull request to add a project, source, or frontend improvement. Keep sources traceable and methods documented. Check each source's own license before reusing its data or code.
-
-The working name and structure can evolve as projects grow. Code in this repository is [MIT licensed](LICENSE); linked resources retain their own licenses.
+The code is [MIT licensed](LICENSE). Linked resources retain their own licenses.
