@@ -1,33 +1,17 @@
 # Philosophical notes
 
-Public Problem Solving exists to expand people's ability to understand and improve the conditions they share. It connects knowledge, people, and projects so that useful work can accumulate and others can carry it forward.
+We are building Public Problem Solving because we believe people should be able to understand and shape the decisions that affect their lives. Our aim is to make it easier to find useful knowledge, connect with others working on a problem, and take action together.
 
-## Public agency
+That work starts with the people who live with a problem. Their experience should help shape the questions we ask, the tools we build, and the changes we pursue. We want our work to strengthen their ability to question decisions and influence what happens next, especially where they have had little say. That means involving people throughout the work and being willing to change our approach in response. [Seth, Technology and (Dis)Empowerment: author's summary](https://www.cse.iitd.ac.in/~aseth/summary.pdf).
 
-People affected by a problem should have a meaningful role in defining it, shaping the response, and judging the result. Technology serves this purpose when it helps people understand their situation, question decisions, and act together. Its value depends on the agency it creates.
+To work together, we need knowledge that others can examine and build on. We want to make the sources behind a claim visible, explain what the evidence can and cannot tell us, and make corrections easy to follow. People should be able to contribute an observation, a question, or an unfinished idea and find help developing it. Small contributions deserve recognition; they often make the next person's work possible. [Gowers, Is Massively Collaborative Mathematics Possible?](https://gowers.wordpress.com/2009/01/27/is-massively-collaborative-mathematics-possible/).
 
-## Shared knowledge
+Working in this way also means making room for disagreement. People bring different needs, experiences, and values to a public problem. We want those differences to deepen our understanding and help us find actions we can support together. Independent groups should be able to keep their own focus while sharing knowledge and collaborating where their work connects. Clear responsibilities and decisions that people can question help make that cooperation possible. [Plurality, What Is Plurality?](https://plurality.net/read/3-0/), [Kreutler, A Prehistory of DAOs](https://paragraph.com/@gnosis-guild-2/a-prehistory-of-daos).
 
-Knowledge grows through observation, research, practical experience, and criticism. Public data becomes useful when people can understand its origin, limits, and relevance. Evidence should be traceable, explanations open to challenge, and corrections visible. Local knowledge belongs alongside technical expertise.
+For that cooperation to last, we have to care for the work and the people doing it. Keeping data current, explaining a method, reviewing a contribution, and helping someone get started all take time. We want to recognize that effort, share responsibility, and make commitments we can sustain. [Eghbal, Working in Public: publisher's overview](https://press.stripe.com/working-in-public).
 
-## Cooperation across differences
+We want each project to have a clear connection to a change that matters. We start with the outcome and work backward: who can act, what would enable them to act, and where can our work help? We can then try a manageable step, learn from the result, and revise our assumptions. [Swartz, Theory of Change](http://www.aaronsw.com/weblog/theoryofchange).
 
-Public problems involve people with different experiences, interests, and values. Working together requires listening, making disagreements understandable, and finding grounds for shared action. Agreement should leave room for dissent, and participation should create a real opportunity to influence decisions.
+Judging that result requires care. We need to consider who benefits, who carries the costs, and whether a useful change in one place creates harm elsewhere. We take responsibility for examining those consequences and changing direction when needed. That responsibility also guides what we share: public knowledge should grow with respect for people's privacy and consent. [The Consilience Project, Development in Progress](https://consilienceproject.org/development-in-progress/).
 
-## Distributed work and responsibility
-
-Independent groups can contribute to a shared purpose while keeping their own focus and initiative. Open methods and reusable work allow learning to travel between projects. Clear responsibilities, fair contribution practices, and understandable decisions help that cooperation endure.
-
-## Care and continuity
-
-Maintaining data, explaining methods, welcoming contributors, and preserving context are part of the work. A useful commons depends on the people who care for it. Projects should make that work visible, recognize its contributors, and remain honest about their capacity and limitations.
-
-## Progress with consequences in view
-
-Improvement must be considered from the perspective of the people and environments affected by it. A project should examine who benefits, who carries the costs, and what its measures leave out. Openness should coexist with privacy, consent, and care for people whose lives are represented in data.
-
-## Learning through action
-
-Start with a concrete public problem and a clear account of how an action could help. Identify who can act, what they need, and which assumptions remain uncertain. Try something feasible, observe its effects, and revise the approach. Success includes useful results and knowledge that makes future work better.
-
-These principles guide a simple practice: make problems understandable, connect existing efforts, share what can responsibly be shared, and help more people participate in improving the world around them.
+We are starting with a small shared home for projects and public data. As it grows, we want it to help people understand one another's work, contribute where they can, and leave useful knowledge for whoever comes next.

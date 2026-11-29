@@ -6,7 +6,7 @@ This is a small foundation: a homepage and two editable catalogs. Data stays in 
 
 ## Philosophy
 
-Our [philosophical backbone](docs/philosophy.md) sets out the principles behind the project: public agency, shared knowledge, cooperation, and learning through action.
+Our [philosophy](docs/philosophy.md) explains why we're building this and how we want to work together.
 
 ## Structure
 
