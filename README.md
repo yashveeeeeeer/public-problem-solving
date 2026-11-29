@@ -4,15 +4,7 @@ A shared frontend for connecting public problems, projects, research, and open d
 
 This is a small foundation: a homepage and two editable catalogs. Data stays in its source repositories; the site currently links to sources rather than importing their datasets.
 
-## Run locally
 
-From this directory, with Python 3 installed:
-
-```sh
-python -m http.server 8000 --bind 127.0.0.1
-```
-
-Open <http://localhost:8000>. No dependencies or build step are required.
 
 ## Structure
 
