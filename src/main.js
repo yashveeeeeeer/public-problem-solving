@@ -1,6 +1,6 @@
 const emptyMessages = {
-  projects: 'Our first projects will appear here as we begin building.',
-  sources: 'Public data sources will appear here as we connect them.',
+  projects: "We're getting started. Our first projects will appear here.",
+  sources: "We're gathering public sources to share here.",
 };
 
 async function loadCatalog(name) {
@@ -74,6 +74,6 @@ const sources = results[1].status === 'fulfilled' ? results[1].value : [];
     document.querySelector(`#${name}-list`).replaceChildren();
     const status = document.querySelector(`#${name}-status`);
     status.hidden = false;
-    status.textContent = `We couldn't load ${name}. Please refresh or try again later.`;
+    status.textContent = `We couldn't load the ${name}. Please refresh the page or try again later.`;
   }
 });
