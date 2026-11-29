@@ -4,7 +4,9 @@ A shared frontend for connecting public problems, projects, research, and open d
 
 This is a small foundation: a homepage and two editable catalogs. Data stays in its source repositories; the site currently links to sources rather than importing their datasets.
 
+## Philosophy
 
+Our [philosophical backbone](docs/philosophy.md) sets out the principles behind the project: public agency, shared knowledge, cooperation, and learning through action.
 
 ## Structure
 
@@ -14,6 +16,7 @@ src/main.js         Catalog rendering and project-to-source links
 src/styles.css      Shared styles
 data/projects.json  Our projects (empty until the first is added)
 data/sources.json   Public repositories and data references
+docs/philosophy.md  The project's philosophical backbone
 ```
 
 ## Add a project or source
